@@ -5,7 +5,6 @@ import java.util.Scanner;
 
 public class Main {
 
-    // Simula el funcionamiento basico de un banco
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
@@ -42,7 +41,6 @@ public class Main {
 
              // Se usa estructura switch porque permite evaluar múltiples
              // opciones de manera más clara que varios if-else anidados
-
             switch (opcion) {
 
                 case 1:
